@@ -1,8 +1,18 @@
+# General
+leJOS Installation includes installing leJOS on PC and SD Card.
+
+SD Card installation requires a blank SD card of at least 2 GB and no more than 32GB. SDXC cards are not supported by the EV3 hardware. The SD card must be formatted as FAT32 and must have at least 400 MB of free space.
+
 # Downloads
-[LeJOS Windows installer](https://sourceforge.net/projects/ev3.lejos.p/files/)
+## leJOS
+[leJOS Windows installer](https://sourceforge.net/projects/ev3.lejos.p/files/)
+
+## EV3 JRE
+[ev3-jre-8](https://drive.google.com/open?id=0B1Qv5PMv183LTTA0MFRCNi0zVGs)
+
+[ev3-jre-7](http://www.oracle.com/technetwork/java/embedded/downloads/javase/javaseemeddedev3-1982511.html)
 
 # Windows Installation
-
 1. Run installer
 
     ![](https://github.com/gseteamproject/smartfactory/wiki/images/lejos-installation-windows-1.png)
@@ -47,14 +57,17 @@
 
     ![](https://github.com/gseteamproject/smartfactory/wiki/images/lejos-installation-windows-9.png)
 
+    If you have not yet downloaded the Oracle JRE for the EV3, click on the link and you will be taken to the Oracle web site to download it. Make sure you choose the Java 7 JRE not the Java 8 SDK, unless you plan to create a Java 8 compact profile.
+
 10. SD Card created 
 
     ![](https://github.com/gseteamproject/smartfactory/wiki/images/lejos-installation-windows-10.png)
 
 11. Insert SD Card into EV3
 
-12. LeJOS installation is complete
+    Installation will take about 10 minutes, and at the end of the process you will keep a short note sequence and the leJOS EV3 menu should be displayed.
+
+12. leJOS installation is complete
 
 # References
-[leJOS - Wiki](https://sourceforge.net/p/lejos/wiki/Windows%20Installation/)
-[guideline](http://www.aplu.ch/home/ev3_inst.html)
+[leJOS - windows installation](https://sourceforge.net/p/lejos/wiki/Windows%20Installation/)
