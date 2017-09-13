@@ -25,15 +25,15 @@ The following procedure will create java 8 environment compatible with leJOS 9.0
 
 6. In the command window type:
 
-    `cd C:\Temp\ejdk8\ejdk1.8.0\bin`
+    `cd C:\Temp\ejdk8\bin`
 
     `jrecreate.bat --dest newjre --profile compact2 --vm client`
 
-    It should start creating the new jre files in the directory `newjre` under `ejdk8\ejdk1.8.0\bin`
+    It should start creating the new jre files in the directory `newjre` under `ejdk8\bin`
 
 7. Wait for the final message and close the command window
 
-8. With the file explorer go to `C:\Temp\ejdk8\ejdk1.8.0\bin`
+8. With the file explorer go to `C:\Temp\ejdk8\bin`
 
 9. Rename the `newjre` directory as something expected by leJOS such as `ejre-8-fcs-b132-linux-arm-sflt-03_mar_2014`
 
