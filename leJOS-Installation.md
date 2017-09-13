@@ -4,13 +4,12 @@ leJOS Installation includes installing leJOS on PC and SD Card.
 SD Card installation requires a blank SD card of at least 2 GB and no more than 32GB. SDXC cards are not supported by the EV3 hardware. The SD card must be formatted as FAT32 and must have at least 400 MB of free space.
 
 # Downloads
-## leJOS
-[leJOS Windows installer](https://sourceforge.net/projects/ev3.lejos.p/files/)
 
-## EV3 JRE
-[ev3-jre-8](https://drive.google.com/open?id=0B1Qv5PMv183LTTA0MFRCNi0zVGs)
-
-[ev3-jre-7](http://www.oracle.com/technetwork/java/embedded/downloads/javase/javaseemeddedev3-1982511.html)
+<table>
+<tr><td>leJOS</td><td><a href="https://sourceforge.net/projects/ev3.lejos.p/files/">leJOS Windows installer</a></td></tr>
+<tr><td rowspan="2">JRE</td><td><a href="https://drive.google.com/open?id=0B1Qv5PMv183LTTA0MFRCNi0zVGs">ev3-jre-8</a></td></tr>
+<tr><td><a href="http://www.oracle.com/technetwork/java/embedded/downloads/javase/javaseemeddedev3-1982511.html">ev3-jre-7</a></td></tr>
+</table>
 
 # Windows Installation
 1. Run installer
@@ -70,4 +69,4 @@ SD Card installation requires a blank SD card of at least 2 GB and no more than 
 12. leJOS installation is complete
 
 # References
-[leJOS - windows installation](https://sourceforge.net/p/lejos/wiki/Windows%20Installation/)
+[leJOS - Windows installation](https://sourceforge.net/p/lejos/wiki/Windows%20Installation/)
