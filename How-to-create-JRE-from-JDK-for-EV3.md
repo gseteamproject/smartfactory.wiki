@@ -7,6 +7,8 @@ The following procedure will create java 8 environment compatible with leJOS 9.0
 
 2. Unzip this file into temporary directory
 
+    It is possible that there will be warnings during extraction because archive can contain symbolic links
+
     For simpler process you may rename the extracted directory as `ejdk8`
 
     In the following a temporary directory is used `C:\Temp`
