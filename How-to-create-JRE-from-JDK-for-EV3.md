@@ -5,11 +5,15 @@ The following procedure will create java 8 environment compatible with leJOS 9.0
 
     You must accept license and login with your Oracle account in order to do this
 
-2. Unzip this file into temporary directory. For simpler process you may rename the extracted directory as `ejdk8`
+2. Unzip this file into temporary directory
+
+    For simpler process you may rename the extracted directory as `ejdk8`
 
     In the following a temporary directory is used `C:\Temp`
 
-3. Go to the directory `ejdk8\ejdk1.8.0\bin` and Open the file `jrecreate.bat`
+3. Go to the directory `ejdk8\bin`
+
+4. Open the file `jrecreate.bat`
 
 4. Add on the first line `SET JAVA_HOME=C:\Program Files\Java\jdk1.8.0_121`
 
