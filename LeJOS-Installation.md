@@ -1,7 +1,12 @@
 # LeJOS
 LeJOS is an operating system that allows to run JAVA code on Lego EV3 controller.
 
-## Installation
+# Windows Installation
+
+Download windows [installer](https://sourceforge.net/projects/ev3.lejos.p/files/) and run it. You will see the following screen:
+
+
+
 Sources and installation instruction can be found on [leJOS - Wiki](https://sourceforge.net/p/lejos/wiki/Windows%20Installation/)
 
 ## Usage
