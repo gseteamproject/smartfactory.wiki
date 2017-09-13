@@ -3,6 +3,8 @@ The following procedure will create java 8 environment compatible with leJOS 9.0
 
 1. Go to [java site](http://www.oracle.com/technetwork/java/embedded/downloads/javase/javaseemeddedev3-1982511.html) and download `ejdk-8-fcs-b132-linux-arm-sflt-03_mar_2014.tar.gz` or the latest
 
+    You must accept license and login with your Oracle account in order to do this
+
 2. Unzip this file into temporary directory. For simpler process you may rename the extracted directory as `ejdk8`
 
     In the following a temporary directory is used `C:\Temp`
