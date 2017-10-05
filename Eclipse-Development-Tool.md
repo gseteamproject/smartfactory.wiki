@@ -1,8 +1,5 @@
-## Download
+## Downloads
 [Eclipse](http://www.eclipse.org/home/index.php)
-
-## Version
-Oxygen 4.7.0
 
 ## Plugins
 * Graphical User Interface (GUI) is developed using _WindowBuilder_ plugin.
