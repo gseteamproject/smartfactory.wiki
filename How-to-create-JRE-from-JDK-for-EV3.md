@@ -1,4 +1,3 @@
-# Create JRE 8 from JDK 8
 The following procedure will create java 8 environment compatible with leJOS 9.0 from Windows. The only extra tool needed is [7ZIP](http://www.7-zip.org/) which can generate .tar and .gz archives.
 
 1. Go to [java site](http://www.oracle.com/technetwork/java/embedded/downloads/javase/javaseemeddedev3-1982511.html) and download `ejdk-8-fcs-b132-linux-arm-sflt-03_mar_2014.tar.gz` or the latest
@@ -45,5 +44,5 @@ The following procedure will create java 8 environment compatible with leJOS 9.0
 
 11.  You have created the JRE file for java8 expected by EV3
 
-# References
+## See also
 [EV3 - Java 8 support](https://lejos.sourceforge.io/forum/viewtopic.php?t=6435)
