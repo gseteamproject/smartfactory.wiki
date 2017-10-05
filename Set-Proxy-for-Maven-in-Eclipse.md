@@ -45,3 +45,36 @@ _/home/{username}/.m2/_
 
 **Directory for Windows users:**<br>
 _C:\Users\{username}/.m2/_
+
+## Step 2:
+Modify the _<proxies>_ tag according to your network proxy settings. Leave the username and password empty, if the are appropriate for you.
+
+For example if the proxy host is _cache.javahelps.com_ and the port number is _3128_, your proxy settings should look like this:
+
+```xml
+<proxies>
+ <!-- Proxy for HTTP -->
+ <proxy>
+  <id>optional</id>
+  <active>true</active>
+  <protocol>http</protocol>
+  <username></username>
+  <password></password>
+  <host>cache.javahelps.com</host>
+  <port>3128</port>
+  <nonProxyHosts>local.net|some.host.com</nonProxyHosts>
+ </proxy>
+
+ <!-- Proxy for HTTPS -->
+ <proxy>
+  <id>optional</id>
+  <active>true</active>
+  <protocol>https</protocol>
+  <username></username>
+  <password></password>
+  <host>cache.javahelps.com</host>
+  <port>3128</port>
+  <nonProxyHosts>local.net|some.host.com</nonProxyHosts>
+ </proxy>
+</proxies>
+```
