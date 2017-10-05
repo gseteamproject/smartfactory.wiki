@@ -78,3 +78,24 @@ For example if the proxy host is _cache.javahelps.com_ and the port number is _3
  </proxy>
 </proxies>
 ```
+
+## Step 3:
+Open your Eclipse and go to Window &rarr; Preferences
+
+## Step 4:
+In the appeared Preferences dialog, expand the Maven &rarr; User Settings
+
+## Step 5:
+Click on the "Browse" button of User Settings, and select the _settings.xml_.
+
+## Step 6:
+Click on the "Update Settings" button to update the settings. If any confirmation dialog appeared, just click "Yes".
+
+## Step 7:
+Click "Apply" and "OK" on the Preferences dialog.
+
+Now your Maven plugin is ready to connect through your proxy server.
+
+## See also
+
+[Java Helps / Set Proxy for Maven in Eclipse](http://www.javahelps.com/2015/08/set-proxy-for-maven-in-eclipse.html)
