@@ -1,4 +1,3 @@
-# Eclipse Development Tool
 [Eclipse](http://www.eclipse.org/home/index.php)
 
 ## Version
