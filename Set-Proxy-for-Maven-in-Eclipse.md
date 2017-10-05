@@ -85,6 +85,8 @@ Open your Eclipse and go to Window &rarr; Preferences
 ## Step 4:
 In the appeared Preferences dialog, expand the Maven &rarr; User Settings
 
+![](https://github.com/gseteamproject/smartfactory/wiki/images/maven-user-settings.png)
+
 ## Step 5:
 Click on the "Browse" button of User Settings, and select the _settings.xml_.
 
