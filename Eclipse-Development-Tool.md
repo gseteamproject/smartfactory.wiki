@@ -2,7 +2,7 @@
 [Eclipse](http://www.eclipse.org/home/index.php)
 
 ## Plugins
-* Graphical User Interface (GUI) is developed using _WindowBuilder_ plugin.
-
 To install plugin, go to _Help->Eclipse Marketplace..._ and search for desired plugin.
+
+* _WindowBuilder_ plugin is used for developing Graphical User Interface (GUI).
 
