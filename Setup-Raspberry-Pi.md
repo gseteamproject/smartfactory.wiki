@@ -21,6 +21,17 @@ A guide to setting up Raspberry Pi
     * Audio cab be played through speakers or headphones using a standard 3.5mm jack
     * No separate audio lead is necessary if HDMI cable is used to connect to a monitor with speakers, as audio can be played directly through the display; but it is possible to connect one if it is preferred to have the audio played through other speakers
 
-## See also
+## Installation
+**New Out Of Box Software (NOOBS)** is an easy operating system installation manager for the Raspberry Pi. It can be downloaded on the Raspberry Pi [website](raspberrypi.org/downloads)
 
-[Raspberry Pi - Setup](https://www.raspberrypi.org/documentation/setup/)
+One the NOOBS zip file is downloaded, its content should be copied to a formatted SD card.
+
+To set up a blank SD card with NOOBS:
+* Format an SD card which is 8GB or larger as FAT.
+* Download and extract the files from the NOOBS zip file.
+* Copy the extracted files onto the SD card, so that these files are at the root directory of the SD card.
+* On first boot, the "RECOVERY" FAT partition will be automatically resized to a minimum, and a list of OSes that are available to install will be displayed
+
+## See also
+* [Raspberry Pi - Setup](https://www.raspberrypi.org/documentation/setup/)
+* [Raspberry Pi - Installation - Noobs](https://www.raspberrypi.org/documentation/installation/noobs.md)
