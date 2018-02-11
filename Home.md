@@ -3,6 +3,7 @@ Welcome to the smartfactory wiki!
 
 * Tools
     * [Eclipse](https://github.com/gseteamproject/smartfactory/wiki/Eclipse)
+    * [NetBeans](https://github.com/gseteamproject/smartfactory/wiki/NetBeans)
 * LEGO
     * [leJOS installation](https://github.com/gseteamproject/smartfactory/wiki/leJOS-Installation)
     * [Create JRE from JDK for EV3](https://github.com/gseteamproject/smartfactory/wiki/Create-JRE-from-JDK-for-EV3)
