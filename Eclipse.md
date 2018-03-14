@@ -5,7 +5,7 @@ Eclipse can be downloaded from [official site](http://www.eclipse.org/home/index
 ## Plugins
 Functionality of Eclipse can be widely increased by various plugins.
 
-To install plugin, go to _Help->Eclipse Marketplace..._ and search for desired one, but not all plugins are supported by latest version of Eclipse.
+To install plugin, go to _Help->Eclipse Marketplace..._ and search for desired one, but not all plugins are supported by the latest version of Eclipse.
 
 Here is a list of useful plugins:
 <table>
