@@ -1,5 +1,6 @@
 To run smartfactory layout demo you should do this steps:
 
+## Steps
 1. assemble mobile robot
 2. put shop-flor scheme
 3. get latest sources with `git pull` command
