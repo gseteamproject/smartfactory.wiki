@@ -11,4 +11,5 @@ Welcome to the smartfactory wiki!
     * [Setup Raspberry Pi](https://github.com/gseteamproject/smartfactory/wiki/Setup-Raspberry-Pi)
 * Guides
     * [Set Proxy for Maven in Eclipse](https://github.com/gseteamproject/smartfactory/wiki/Set-Proxy-for-Maven-in-Eclipse)
-    
+* Layout
+    * [Run Layout Demo](https://github.com/gseteamproject/smartfactory/wiki/Run-Layout-demo)
