@@ -7,6 +7,7 @@ Welcome to the smartfactory wiki!
 * LEGO
     * [leJOS installation](https://github.com/gseteamproject/smartfactory/wiki/leJOS-Installation)
     * [Create JRE from JDK for EV3](https://github.com/gseteamproject/smartfactory/wiki/Create-JRE-from-JDK-for-EV3)
+    * [Lego Robot](https://github.com/gseteamproject/smartfactory/wiki/Lego-Robot)
 * Raspberry Pi
     * [Setup Raspberry Pi](https://github.com/gseteamproject/smartfactory/wiki/Setup-Raspberry-Pi)
 * Guides
